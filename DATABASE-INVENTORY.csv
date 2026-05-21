@@ -1,0 +1,101 @@
+Product ID,Name,quantity,price
+prod_1,cable,40,2000
+prod_2,scanner,80,299
+prod_3,Wire,76,900
+prod_4,Monitor,54,6000
+prod_5,Laptop Stand,98,3000
+prod_6,Webcam,25,2500
+prod_7,Headphones,20,3000
+prod_8,Speaker,45,870
+prod_9,Microphone,87,234
+prod_10,Mouse Pad,65,819
+prod_11,HDMI Cable,24,391
+prod_12,VGA Cable,13,389
+prod_13,SSD 256GB,45,282
+prod_14,SSD 512GB,68,870
+prod_15,HDD 1TB ,90,210
+prod_16,HDD 2TB,43,930
+prod_17,RAM 8GB,76,940
+prod_18,RAM 16GB,43,291
+prod_19,Graphics Card,56,137
+prod_20,Power Supply,71,3910
+prod_21,CPU Fan,92,4190
+prod_22,Motherboard,85,4104
+prod_23,Processor,87,2910
+prod_24,Processor i7,39,4892
+prod_25,Laptop Bag,94,900
+prod_26,Printer,87,3290
+prod_27,Ink Cartridge,20,3810
+prod_28,Toner,27,9320
+prod_29,Projector,9,3820
+prod_30,Extension Cable,31,2819
+prod_31,UPS,23,1922
+prod_32,Router,5,8392
+prod_33,Switch,100,1892
+prod_34,LAN Cable,43,1928
+prod_35,Pen Drive,56,8191
+prod_36,Pen Drive 32GB,53,8298
+prod_37,Pen Drive 64GB,27,2891
+prod_38,External HDD,67,8919
+prod_39,Tablet,83,2891
+prod_40,Smartphone,79,8911
+prod_41,Charger,13,8911
+prod_42,Power Bank,42,2192
+prod_43,LED Light,19,2280
+prod_44,Desk Lamp,47,2900
+prod_45,Office Chair,56,2300
+prod_46,Office Table,93,1924
+prod_47,Notebook,24,9910
+prod_48,Marker,39,1892
+prod_49,Whiteboard,10,8239
+prod_50,Stapler,70,8191
+prod_51,Punch Machine,40,8301
+prod_52,Calculator,40,8334
+prod_53,Paper Ream,64,2892
+prod_54,File Folder,38,8291
+prod_55,Clipboard,56,8231
+prod_56,Sticky Notes,49,3890
+prod_57,Glue Stick,42,9201
+prod_58,Scissors,26,8239
+prod_59,Tape Roll,34,9203
+prod_60,Envelope Pack,83,2903
+prod_61,Label Printer,86,3910
+prod_62,Barcode Scanner,89,1891
+prod_63,"Cash Drawer	",49,9023
+prod_64,Receipt Printer,58,9302
+prod_65,Security Camera,63,1010
+prod_66,DVR System,42,9201
+prod_67,Alarm System,64,1932
+prod_68,Door Sensor,69,9102
+prod_69,Motion Sensor,74,2901
+prod_70,Smart Bulb,30,9201
+prod_71,Smart Plug,62,9183
+prod_72,Smart Switch,83,2911
+prod_73,Air Conditioner,94,2193
+prod_74,Ceiling Fan,84,2901
+prod_75,Table Fan,38,3840
+prod_76,Water Dispenser,84,8013
+prod_77,Refrigerator,56,2901
+prod_78,Microwave Oven,64,2830
+prod_79,Electric Kettle,42,9101
+prod_80,Coffee Maker,,2133
+prod_81,Toaster,65,9210
+prod_82,Blender,75,3134
+prod_83,Vacuum Cleaner,41,1023
+prod_84,Iron,14,3801
+prod_85,Washing Machine,53,9113
+prod_86,Heater,65,9103
+prod_87,Generator,74,1093
+prod_88,Inverter,53,1901
+prod_89,Surge Protector,56,9301
+prod_90,Cable Organizer,24,4222
+prod_91,Tool Kit,23,2002
+prod_92,Screwdriver Set,76,9011
+prod_93,Drill Machine,45,9320
+prod_94,Measuring Tape,63,4820
+prod_95,Ladder,57,3801
+prod_96,Safety Gloves,52,383
+prod_97,Airpods,87,191
+prod_98,Wireless charger,53,2900
+prod_99,Breadboard,56,2901
+prod_100,dmm,88,383
